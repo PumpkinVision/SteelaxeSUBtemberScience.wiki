@@ -47,7 +47,7 @@ Recipes are also managed by restricting the ingredients that may be randomly sel
   * individual ingredient complexity - easy, med, or hard range
   * 2 low avg qty ingredients
   * 2 high avg qty ingredients
-  * (Although the ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact that we still have to make all previous science packs for each round of research, should provide a significant, but hopefully sane, additional degree of difficulty.)
+  * (Although the hard recipe ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact that we still have to make all previous science packs for each round of research, should make hard recipes feel significantly harder.)
 
 Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
 
