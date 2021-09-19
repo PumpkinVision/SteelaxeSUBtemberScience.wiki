@@ -1,4 +1,4 @@
-# Welcome to the SteelaxeSUBtemberScience wiki!
+# Welcome to the Steelaxe SUBtember Science wiki!
 
 This Factorio mod defines 1000 new science packs. The research unlock for each science pack is 100 of the previous sciences, including all vanilla sciences. For example, to unlock the first new science, we feed the following to the labs:
 * 100 red
