@@ -36,15 +36,15 @@ Recipes are also managed by restricting the ingredients that may be randomly sel
 
 ### Recipe difficulty levels
 * easy recipe
-  * individual ingredient complexity - easy range
+  * individual ingredient challenge - easy range
   * 2 low avg qty ingredients
   * 1 high avg qty ingredient
 * med recipe (first used per user setting and then used until user setting for first hard recipe)
-  * individual ingredient complexity - easy or med range
+  * individual ingredient challenge - easy or med range
   * 2 low avg qty ingredients
   * 2 high avg qty ingredients
 * hard recipe (first used per user setting)
-  * individual ingredient complexity - easy, med, or hard range
+  * individual ingredient challenge - easy, med, or hard range
   * 2 low avg qty ingredients
   * 2 high avg qty ingredients
   * (Although the hard recipe ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact that we still have to make all previous science packs for each round of research, should make hard recipes feel significantly harder.)
@@ -53,7 +53,7 @@ When selecting ingredients for each recipe slot, no attempt is made to avoid sel
 
 Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range. Likewise, a medium recipe may choose from easy or medium ingredients. It does not exclude easy ingredients, nor are medium ingredients weighted over easy. Simply based on counts, there is a bias towards easy ingredients. Perhaps a future version of this mod will address this by introducing a countering bias (to some degree) towards harder ingredients.
 
-### Ingredient ranges
+### Ingredient challenge ranges
 * easy ingredients
   * accumulator
   * arithmetic-combinator
