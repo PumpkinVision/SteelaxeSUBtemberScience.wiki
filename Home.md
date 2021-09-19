@@ -255,3 +255,4 @@ Note that a hard recipe may select from the easy, medium, or hard ranges. It is 
   * satellite
   * speed-module-3
   * spidertron
+  * used-up-uranium-fuel-cell
