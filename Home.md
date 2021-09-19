@@ -1,4 +1,4 @@
-Welcome to the SteelaxeSUBtemberScience wiki!
+# Welcome to the SteelaxeSUBtemberScience wiki!
 
 This Factorio mod defines 1000 new science packs. The research unlock for each science pack is 100 of the previous sciences, including all vanilla sciences. For example, to unlock the first new science, we feed the following to the labs:
 100 red
@@ -14,33 +14,34 @@ The third new science pack will require all of the vanilla science, 100 of the f
 
 The production recipe for each new science is random. The rest of the game is vanilla. The new sciences are introduced only to provide large, random production goals. They do not unlock new technologies apart from additional science.
 
-Recipe randomization plan:
-  The recipes are random, but the randomization is controlled.
-  The first set of science packs encountered have an "easy" difficulty. The next, "medium", and the final, "hard".
-  (Note that the earlier sciences have to be run again and again to research later sciences. If a recipe is going to be hard, we do
-  not want it to be an early recipe.)
-  The player is able to choose when the sequence of recipes transitions from easy to medium and from medium to hard.
-  In settings, they choose the first science pack that will be medium and the first science pack that will be hard.
-  These default to the values of 25 and 50.
+## Recipe randomization plan:
+### Overview
+The recipes are random, but the randomization is controlled.
+The first set of science packs encountered have an "easy" difficulty. The next, "medium", and the final, "hard".
+(Note that the earlier sciences have to be run again and again to research later sciences. If a recipe is going to be hard, we do not want it to be an early recipe.)
+The player is able to choose when the sequence of recipes transitions from easy to medium and from medium to hard.
+In settings, they choose the first science pack that will be medium and the first science pack that will be hard.
+These settings default to the values of 25 and 50.
 
-  All recipes are built according to templates.
-  The templates make use of two 'types' of ingredients.
-  A "low average qty" ingredient has a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
-  A "high average qty" ingredient has an even change of having a qty between 5 and 20.
-  Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5.
-  So higher average qty ingredients are guaranteed to be higher; they are just higher on average.
+### Templates
+All recipes are built according to templates.
+The templates make use of two 'types' of ingredients.
+A "low average qty" ingredient has a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
+A "high average qty" ingredient has an even change of having a qty between 5 and 20.
+Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5.
+So higher average qty ingredients are guaranteed to be higher; they are just higher on average.
 
-  Recipes are also managed by restricting the ingredients that may be randomly selected.
-  The author (PumpkinVision) eyeballed ingredients to first judge some too easy or too hard.
-  These ingredients (iron ore, copper cable, nucler reactors, silos, etc.) are excluded from all recipes.
-  Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
+Recipes are also managed by restricting the ingredients that may be randomly selected.
+The author (PumpkinVision) eyeballed ingredients to first judge some too easy or too hard.
+These ingredients (iron ore, copper cable, nuclear reactors, silos, etc.) are excluded from all recipes.
+Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
 
-  Recipe difficulty levels:
-  easy
-    individual ingredient complexity - easy range
-    2 A ingredients
-    1 B ingredient
-  med (second third of the science packs)
+### Recipe difficulty levels
+* easy
+** individual ingredient complexity - easy range
+** 2 A ingredients
+** 1 B ingredient
+med (second third of the science packs)
     individual ingredient complexity - easy or med range
     2 A ingredients
     2 B ingredients
