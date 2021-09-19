@@ -9,8 +9,8 @@ This Factorio mod defines 1000 new science packs. The research unlock for each s
 * 100 military
 * 100 space
 
-* The second new science pack will require all of that science plus 100 of the first new science.
-* The third new science pack will require all of the vanilla science, 100 of the first science, and 100 of the second science.
+  * The second new science pack will require all of that science plus 100 of the first new science.
+  * The third new science pack will require all of the vanilla science, 100 of the first science, and 100 of the second science.
 
 The production recipe for each new science is random. The rest of the game is vanilla. The new sciences are introduced only to provide large, random production goals. They do not unlock new technologies apart from additional science.
 
