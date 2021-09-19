@@ -30,7 +30,7 @@ All recipes are built according to templates.
   * "low average qty" ingredient has a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
   * "high average qty" ingredient has an even chance of having a qty between 5 and 20.
 
-Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5. So higher average qty ingredients aren't guaranteed to be higher; they are just higher on average.
+Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5. So higher average qty ingredients aren't guaranteed to be higher; they are just higher on average, and they have a higher ceiling.
 
 Recipes are also managed by restricting the ingredients that may be randomly selected. First, ingredients were eyeballed to exclude some as too easy or too hard. These ingredients (iron ore, copper cable, nuclear reactors, silos, etc.) are excluded from all recipes. Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
 
