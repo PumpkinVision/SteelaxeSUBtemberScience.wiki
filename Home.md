@@ -25,31 +25,29 @@ These settings default to the values of 25 and 50.
 
 ### Templates
 All recipes are built according to templates.
-The templates make use of two 'types' of ingredients.
-A "low average qty" ingredient has a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
-A "high average qty" ingredient has an even change of having a qty between 5 and 20.
-Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5.
-So higher average qty ingredients are guaranteed to be higher; they are just higher on average.
 
-Recipes are also managed by restricting the ingredients that may be randomly selected.
-The author (PumpkinVision) eyeballed ingredients to first judge some too easy or too hard.
-These ingredients (iron ore, copper cable, nuclear reactors, silos, etc.) are excluded from all recipes.
-Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
+* The templates make use of two 'types' of ingredients.
+  * "low average qty" ingredient has a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
+  * "high average qty" ingredient has an even change of having a qty between 5 and 20.
+
+Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5. So higher average qty ingredients are guaranteed to be higher; they are just higher on average.
+
+Recipes are also managed by restricting the ingredients that may be randomly selected. The author (PumpkinVision) eyeballed ingredients to first judge some too easy or too hard. These ingredients (iron ore, copper cable, nuclear reactors, silos, etc.) are excluded from all recipes. Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
 
 ### Recipe difficulty levels
 * easy
   * individual ingredient complexity - easy range
-  * 2 A ingredients
-  * 1 B ingredient
+  * 2 low avg qty ingredients
+  * 1 high avg qty ingredient
 * med
   * individual ingredient complexity - easy or med range
-  * 2 A ingredients
-  * 2 B ingredients
+  * 2 low avg qty ingredients
+  * 2 high avg qty ingredients
 * hard
   * individual ingredient complexity - easy, med, or hard range
-  * 2 A ingredients
-  * 2 B ingredients
-  * (Although the ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact tha we still have to make all previous science packs for each round of research, should provide a significant, but hopefully sane, additional degree of difficulty.)
+  * 2 low avg qty ingredients
+  * 2 high avg qty ingredients
+  * (Although the ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact that we still have to make all previous science packs for each round of research, should provide a significant, but hopefully sane, additional degree of difficulty.)
 
 Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
 
