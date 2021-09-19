@@ -1,6 +1,6 @@
 # Welcome to the Steelaxe SUBtember Science wiki!
 
-This Factorio mod defines 1000 new science packs. The research unlock for each science pack is 100 of the previous sciences, including all vanilla sciences. For example, to unlock the first new science, we feed the following to the labs:
+This Factorio mod defines up to 1000 new science packs. The research unlock for each science pack is 100 of the previous sciences, including all vanilla sciences. For example, to unlock the first new science, we feed the following to the labs:
 * 100 red
 * 100 green
 * 100 blue
@@ -12,16 +12,16 @@ This Factorio mod defines 1000 new science packs. The research unlock for each s
   * The second new science pack will require all of that science plus 100 of the first new science.
   * The third new science pack will require all of the vanilla science, 100 of the first science, and 100 of the second science.
 
-The production recipe for each new science is random. The rest of the game is vanilla. The new sciences are introduced only to provide large, random production goals. They do not unlock new technologies apart from additional science.
+The production recipe for each new science is random. The rest of the game is vanilla. The new sciences are introduced only to provide large, random production goals. They do not unlock new technologies apart from additional science. The player selects how many science packs to generate in mod settings.
 
 ## Recipe randomization plan
 ### Overview
-The recipes are random, but the randomization is controlled.
-The first set of science packs encountered have an "easy" difficulty. The next, "medium", and the final, "hard".
-(Note that the earlier sciences have to be run again and again to research later sciences. If a recipe is going to be hard, we do not want it to be an early recipe.)
-The player is able to choose when the sequence of recipes transitions from easy to medium and from medium to hard.
-In settings, they choose the first science pack that will be medium and the first science pack that will be hard.
-These settings default to the values of 25 and 50.
+* The recipes are random, but the randomization is controlled.
+* The first set of science packs encountered have an "easy" difficulty. The next, "medium", and the final, "hard". (Note that the earlier sciences have to be run again and again to research later sciences. If a recipe is going to be hard, we do not want it to be an early recipe.)
+* The player chooses how many science packs to generate.
+* The player chooses when the sequence of recipes transitions from easy to medium and from medium to hard.
+  * In settings, they choose the first science pack that will be medium and the first science pack that will be hard. These settings default to the values of 25 and 50.
+* The player chooses the seed used by the randomizer.
 
 ### Templates
 All recipes are built according to templates.
