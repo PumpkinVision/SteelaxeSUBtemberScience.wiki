@@ -35,15 +35,15 @@ Note that a "low" average qty ingredient can reach as high as 8 and a "high" ave
 Recipes are also managed by restricting the ingredients that may be randomly selected. First, the author (PumpkinVision) eyeballed ingredients to exclude some as too easy or too hard. These ingredients (iron ore, copper cable, nuclear reactors, silos, etc.) are excluded from all recipes. Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
 
 ### Recipe difficulty levels
-* easy
+* easy recipe
   * individual ingredient complexity - easy range
   * 2 low avg qty ingredients
   * 1 high avg qty ingredient
-* med
+* med recipe (first used per user setting and then used until user setting for first hard recipe)
   * individual ingredient complexity - easy or med range
   * 2 low avg qty ingredients
   * 2 high avg qty ingredients
-* hard
+* hard recipe (first used per user setting)
   * individual ingredient complexity - easy, med, or hard range
   * 2 low avg qty ingredients
   * 2 high avg qty ingredients
@@ -52,7 +52,7 @@ Recipes are also managed by restricting the ingredients that may be randomly sel
 Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
 
 ### Ingredient ranges
-* easy
+* easy ingredients
   * accumulator
   * arithmetic-combinator
   * assembling-machine-1
@@ -148,7 +148,7 @@ Note that a hard recipe may select from the easy, medium, or hard ranges. It is 
   * wood
   * wooden-chest
       
-* medium
+* medium ingredients
   * advanced-circuit
   * artillery-shell
   * artillery-targeting-remote
@@ -196,7 +196,7 @@ Note that a hard recipe may select from the easy, medium, or hard ranges. It is 
   * substation
   * tank  
 
-* hard
+* hard ingredients
   * artillery-turret
   * assembling-machine-3
   * atomic-bomb
@@ -220,7 +220,7 @@ Note that a hard recipe may select from the easy, medium, or hard ranges. It is 
   * uranium-ore
   * uranium-rounds-magazine
 
-* too easy (excluded as science pack ingredients)
+* too easy ingredients (excluded as science pack ingredients)
   * burner-inserter
   * burner-mining-drill
   * copper-cable
@@ -235,7 +235,7 @@ Note that a hard recipe may select from the easy, medium, or hard ranges. It is 
   * small-electric-pole
   * stone
 
-* too hard (excluded as science pack ingredients)
+* too hard ingredients (excluded as science pack ingredients)
   * centrifuge
   * destroyer-capsule
   * discharge-defense-equipment
