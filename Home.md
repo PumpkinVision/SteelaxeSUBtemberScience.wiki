@@ -1,13 +1,13 @@
 # Welcome to the SteelaxeSUBtemberScience wiki!
 
 This Factorio mod defines 1000 new science packs. The research unlock for each science pack is 100 of the previous sciences, including all vanilla sciences. For example, to unlock the first new science, we feed the following to the labs:
-100 red
-100 green
-100 blue
-100 yellow
-100 purple
-100 military
-100 space
+* 100 red
+* 100 green
+* 100 blue
+* 100 yellow
+* 100 purple
+* 100 military
+* 100 space
 
 The second new science pack will require all of that science plus 100 of the first new science.
 The third new science pack will require all of the vanilla science, 100 of the first science, and 100 of the second science.
@@ -38,117 +38,117 @@ Ranges were then established for "easy", "medium", and "hard", also based on the
 
 ### Recipe difficulty levels
 * easy
-** individual ingredient complexity - easy range
-** 2 A ingredients
-** 1 B ingredient
-med (second third of the science packs)
-    individual ingredient complexity - easy or med range
-    2 A ingredients
-    2 B ingredients
-  hard (final third of the science packs)
-    individual ingredient complexity - easy, med, or hard range
-    2 A ingredients
-    2 B ingredients
-    (Although the ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact tha we still have to make
-    all previous science packs for each round of research, should provide a significant, but hopefully sane, additional degree of difficulty.)
+  * individual ingredient complexity - easy range
+  * 2 A ingredients
+  * 1 B ingredient
+* med
+  * individual ingredient complexity - easy or med range
+  * 2 A ingredients
+  * 2 B ingredients
+* hard
+  * individual ingredient complexity - easy, med, or hard range
+  * 2 A ingredients
+  * 2 B ingredients
+  * (Although the ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact tha we still have to make all previous science packs for each round of research, should provide a significant, but hopefully sane, additional degree of difficulty.)
 
-    Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
-    ingredient ranges:
-    easy:
-      accumulator
-      arithmetic-combinator
-      assembling-machine-1
-      battery
-      big-electric-pole
-      boiler
-      cannon-shell
-      car
-      cargo-wagon
-      chemical-plant
-      coal
-      concrete
-      constant-combinator
-      construction-robot
-      copper-plate
-      decider-combinator
-      discharge-defense-remote
-      effectivity-module
-      electric-mining-drill
-      electronic-circuit
-      empty-barrel
-      engine-unit
-      explosive-cannon-shell
-      explosive-rocket
-      explosives
-      express-splitter
-      express-transport-belt
-      express-underground-belt
-      fast-inserter
-      fast-splitter
-      fast-transport-belt
-      fast-underground-belt
-      firearm-magazine
-      flamethrower
-      flamethrower-ammo
-      fluid-wagon
-      gate
-      grenade
-      hazard-concrete
-      heavy-oil
-      inserter
-      iron-chest
-      iron-plate
-      landfill
-      land-mine
-      light-oil
-      logistic-chest-active-provider
-      logistic-chest-buffer
-      logistic-chest-passive-provider
-      logistic-chest-requester
-      logistic-chest-storage
-      logistic-robot
-      long-handed-inserter
-      lubricant
-      medium-electric-pole
-      offshore-pump
-      petroleum-gas
-      piercing-rounds-magazine
-      piercing-shotgun-shell
-      pipe
-      pipe-to-ground
-      plastic-bar
-      poison-capsule
-      power-switch
-      productivity-module
-      programmable-speaker
-      pump
-      rail
-      rail-chain-signal
-      rail-signal
-      repair-pack
-      rocket
-      shotgun-shell
-      slowdown-capsule
-      small-lamp
-      speed-module
-      splitter
-      steam
-      steam-engine
-      steel-chest
-      steel-furnace
-      steel-plate
-      stone-brick
-      stone-furnace
-      stone-wall
-      storage-tank
-      sulfur
-      sulfuric-acid
-      train-stop
-      transport-belt
-      underground-belt
-      water
-      wood
-      wooden-chest
+Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
+ingredient ranges:
+* easy:
+  * accumulator
+  * arithmetic-combinator
+  * assembling-machine-1
+  * battery
+  * big-electric-pole
+  * boiler
+  * cannon-shell
+  * car
+  * cargo-wagon
+  * chemical-plant
+  * coal
+  * concrete
+  * constant-combinator
+  * construction-robot
+  * copper-plate
+  * decider-combinator
+  * discharge-defense-remote
+  * effectivity-module
+  * electric-mining-drill
+  * electronic-circuit
+  * empty-barrel
+  * engine-unit
+  * explosive-cannon-shell
+  * explosive-rocket
+  * explosives
+  * express-splitter
+  * express-transport-belt
+  * express-underground-belt
+  * fast-inserter
+  * fast-splitter
+  * fast-transport-belt
+  * fast-underground-belt
+  * firearm-magazine
+  * flamethrower
+  * flamethrower-ammo
+  * fluid-wagon
+  * gate
+  * grenade
+  * hazard-concrete
+  * heavy-oil
+  * inserter
+  * iron-chest
+  * iron-plate
+  * landfill
+  * land-mine
+  * light-oil
+  * logistic-chest-active-provider
+  * logistic-chest-buffer
+  * logistic-chest-passive-provider
+  * logistic-chest-requester
+  * logistic-chest-storage
+  * logistic-robot
+  * long-handed-inserter
+  * lubricant
+  * medium-electric-pole
+  * offshore-pump
+  * petroleum-gas
+  * piercing-rounds-magazine
+  * piercing-shotgun-shell
+  * pipe
+  * pipe-to-ground
+  * plastic-bar
+  * poison-capsule
+  * power-switch
+  * productivity-module
+  * programmable-speaker
+  * pump
+  * rail
+  * rail-chain-signal
+  * rail-signal
+  * repair-pack
+  * rocket
+  * shotgun-shell
+  * slowdown-capsule
+  * small-lamp
+  * speed-module
+  * splitter
+  * steam
+  * steam-engine
+  * steel-chest
+  * steel-furnace
+  * steel-plate
+  * stone-brick
+  * stone-furnace
+  * stone-wall
+  * storage-tank
+  * sulfur
+  * sulfuric-acid
+  * train-stop
+  * transport-belt
+  * underground-belt
+  * water
+  * wood
+  * wooden-chest
+      
 
     medium:
       advanced-circuit
