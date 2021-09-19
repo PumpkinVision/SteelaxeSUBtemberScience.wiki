@@ -49,7 +49,7 @@ Recipes are also managed by restricting the ingredients that may be randomly sel
   * 2 high avg qty ingredients
   * (Although the hard recipe ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact that we still have to make all previous science packs for each round of research, should make hard recipes feel significantly harder.)
 
-Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
+Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range. Likewise, a medium recipe may choose from easy or medium ingredients. It does not exclude easy ingredients, nor are medium ingredients weighted over easy. Simply based on counts, there is a bias towards easy ingredients. Perhaps a future version of this mod will address this by introducing a countering bias (to some degree) towards harder ingredients.
 
 ### Ingredient ranges
 * easy ingredients
