@@ -32,7 +32,7 @@ All recipes are built according to templates.
 
 Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5. So higher average qty ingredients aren't guaranteed to be higher; they are just higher on average.
 
-Recipes are also managed by restricting the ingredients that may be randomly selected. First, the author eyeballed ingredients to exclude some as too easy or too hard. These ingredients (iron ore, copper cable, nuclear reactors, silos, etc.) are excluded from all recipes. Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
+Recipes are also managed by restricting the ingredients that may be randomly selected. First, ingredients were eyeballed to exclude some as too easy or too hard. These ingredients (iron ore, copper cable, nuclear reactors, silos, etc.) are excluded from all recipes. Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
 
 ### Recipe difficulty levels
 * easy recipe
