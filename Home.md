@@ -52,8 +52,9 @@ Ranges were then established for "easy", "medium", and "hard", also based on the
   * (Although the ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact tha we still have to make all previous science packs for each round of research, should provide a significant, but hopefully sane, additional degree of difficulty.)
 
 Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
-ingredient ranges:
-* easy:
+
+### Ingredient ranges
+* easy
   * accumulator
   * arithmetic-combinator
   * assembling-machine-1
@@ -149,109 +150,108 @@ ingredient ranges:
   * wood
   * wooden-chest
       
+* medium
+  * advanced-circuit
+  * artillery-shell
+  * artillery-targeting-remote
+  * artillery-wagon
+  * assembling-machine-2
+  * battery-equipment
+  * belt-immunity-equipment
+  * cliff-explosives
+  * cluster-grenade
+  * combat-shotgun
+  * effectivity-module-2
+  * electric-engine-unit
+  * electric-furnace
+  * energy-shield-equipment
+  * filter-inserter
+  * flamethrower-turret
+  * flying-robot-frame
+  * gun-turret
+  * heat-pipe
+  * lab
+  * laser-turret
+  * light-armor
+  * locomotive
+  * low-density-structure
+  * night-vision-equipment
+  * oil-refinery
+  * productivity-module-2
+  * pumpjack
+  * radar
+  * refined-concrete
+  * refined-hazard-concrete
+  * roboport
+  * rocket-control-unit
+  * rocket-fuel
+  * rocket-launcher
+  * shotgun
+  * solar-panel
+  * solar-panel-equipment
+  * solid-fuel
+  * speed-module-2
+  * spidertron-remote
+  * stack-filter-inserter
+  * stack-inserter
+  * submachine-gun
+  * substation
+  * tank  
 
-    medium:
-      advanced-circuit
-      artillery-shell
-      artillery-targeting-remote
-      artillery-wagon
-      assembling-machine-2
-      battery-equipment
-      belt-immunity-equipment
-      cliff-explosives
-      cluster-grenade
-      combat-shotgun
-      effectivity-module-2
-      electric-engine-unit
-      electric-furnace
-      energy-shield-equipment
-      filter-inserter
-      flamethrower-turret
-      flying-robot-frame
-      gun-turret
-      heat-pipe
-      lab
-      laser-turret
-      light-armor
-      locomotive
-      low-density-structure
-      night-vision-equipment
-      oil-refinery
-      productivity-module-2
-      pumpjack
-      radar
-      refined-concrete
-      refined-hazard-concrete
-      roboport
-      rocket-control-unit
-      rocket-fuel
-      rocket-launcher
-      shotgun
-      solar-panel
-      solar-panel-equipment
-      solid-fuel
-      speed-module-2
-      spidertron-remote
-      stack-filter-inserter
-      stack-inserter
-      submachine-gun
-      substation
-      tank
+* hard
+  * artillery-turret
+  * assembling-machine-3
+  * atomic-bomb
+  * battery-mk2-equipment
+  * beacon
+  * defender-capsule
+  * distractor-capsule
+  * exoskeleton-equipment
+  * explosive-uranium-cannon-shell
+  * heat-exchanger
+  * heavy-armor
+  * modular-armor
+  * nuclear-fuel
+  * personal-roboport-equipment
+  * processing-unit
+  * steam-turbine
+  * uranium-235
+  * uranium-238
+  * uranium-cannon-shell
+  * uranium-fuel-cell
+  * uranium-ore
+  * uranium-rounds-magazine
 
-    hard:
-      artillery-turret
-      assembling-machine-3
-      atomic-bomb
-      battery-mk2-equipment
-      beacon
-      defender-capsule
-      distractor-capsule
-      exoskeleton-equipment
-      explosive-uranium-cannon-shell
-      heat-exchanger
-      heavy-armor
-      modular-armor
-      nuclear-fuel
-      personal-roboport-equipment
-      processing-unit
-      steam-turbine
-      uranium-235
-      uranium-238
-      uranium-cannon-shell
-      uranium-fuel-cell
-      uranium-ore
-      uranium-rounds-magazine
+* too easy (excluded as science pack ingredients)
+  * burner-inserter
+  * burner-mining-drill
+  * copper-cable
+  * copper-ore
+  * crude-oil
+  * green-wire
+  * iron-gear-wheel
+  * iron-ore
+  * iron-stick
+  * pistol
+  * red-wire
+  * small-electric-pole
+  * stone
 
-    too easy (not selectable):
-      burner-inserter
-      burner-mining-drill
-      copper-cable
-      copper-ore
-      crude-oil
-      green-wire
-      iron-gear-wheel
-      iron-ore
-      iron-stick
-      pistol
-      red-wire
-      small-electric-pole
-      stone
-
-    too hard (not selectable):
-      centrifuge
-      destroyer-capsule
-      discharge-defense-equipment
-      effectivity-module-3
-      energy-shield-mk2-equipment
-      fusion-reactor-equipment
-      nuclear-reactor
-      personal-laser-defense-equipment
-      personal-roboport-mk2-equipment
-      power-armor
-      power-armor-mk2
-      productivity-module-3
-      raw-fish (very dependent on coastline)
-      rocket-silo
-      satellite
-      speed-module-3
-      spidertron
+* too hard (excluded as science pack ingredients)
+  * centrifuge
+  * destroyer-capsule
+  * discharge-defense-equipment
+  * effectivity-module-3
+  * energy-shield-mk2-equipment
+  * fusion-reactor-equipment
+  * nuclear-reactor
+  * personal-laser-defense-equipment
+  * personal-roboport-mk2-equipment
+  * power-armor
+  * power-armor-mk2
+  * productivity-module-3
+  * raw-fish (very dependent on coastline)
+  * rocket-silo
+  * satellite
+  * speed-module-3
+  * spidertron
