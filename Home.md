@@ -14,4 +14,243 @@ The third new science pack will require all of the vanilla science, 100 of the f
 
 The production recipe for each new science is random. The rest of the game is vanilla. The new sciences are introduced only to provide large, random production goals. They do not unlock new technologies apart from additional science.
 
-Since the earlier sciences will be used more than later sciences, the parameters will be adjusted so that the earlier sciences in particular are not too hard. If difficulty is rated on a scale of easy, medium, and hard, then the first 333 science packs will be guaranteed to be easy, the next 333 may range between easy and medium, and the final 334 may be easy, medium, or hard. Difficulty is a function of number of ingredients, qty per ingredient, and expense of ingredient. For example, an easy science pack will not have even 1 unit of a silo as an ingredient, whereas a hard recipe might.
+Recipe randomization plan:
+  The recipes are random, but the randomization is controlled.
+  The first set of science packs encountered have an "easy" difficulty. The next, "medium", and the final, "hard".
+  (Note that the earlier sciences have to be run again and again to research later sciences. If a recipe is going to be hard, we do
+  not want it to be an early recipe.)
+  The player is able to choose when the sequence of recipes transitions from easy to medium and from medium to hard.
+  In settings, they choose the first science pack that will be medium and the first science pack that will be hard.
+  These default to the values of 25 and 50.
+
+  All recipes are built according to templates.
+  The templates make use of two 'types' of ingredients.
+  A "low average qty" ingredient has a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
+  A "high average qty" ingredient has an even change of having a qty between 5 and 20.
+  Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5.
+  So higher average qty ingredients are guaranteed to be higher; they are just higher on average.
+
+  Recipes are also managed by restricting the ingredients that may be randomly selected.
+  The author (PumpkinVision) eyeballed ingredients to first judge some too easy or too hard.
+  These ingredients (iron ore, copper cable, nucler reactors, silos, etc.) are excluded from all recipes.
+  Ranges were then established for "easy", "medium", and "hard", also based on the eyeball method.
+
+  Recipe difficulty levels:
+  easy
+    individual ingredient complexity - easy range
+    2 A ingredients
+    1 B ingredient
+  med (second third of the science packs)
+    individual ingredient complexity - easy or med range
+    2 A ingredients
+    2 B ingredients
+  hard (final third of the science packs)
+    individual ingredient complexity - easy, med, or hard range
+    2 A ingredients
+    2 B ingredients
+    (Although the ingredient pattern is the same as medium, the addition of hard ingredients, together with the fact tha we still have to make
+    all previous science packs for each round of research, should provide a significant, but hopefully sane, additional degree of difficulty.)
+
+    Note that a hard recipe may select from the easy, medium, or hard ranges. It is not guaranteed to select from the hard range.
+    ingredient ranges:
+    easy:
+      accumulator
+      arithmetic-combinator
+      assembling-machine-1
+      battery
+      big-electric-pole
+      boiler
+      cannon-shell
+      car
+      cargo-wagon
+      chemical-plant
+      coal
+      concrete
+      constant-combinator
+      construction-robot
+      copper-plate
+      decider-combinator
+      discharge-defense-remote
+      effectivity-module
+      electric-mining-drill
+      electronic-circuit
+      empty-barrel
+      engine-unit
+      explosive-cannon-shell
+      explosive-rocket
+      explosives
+      express-splitter
+      express-transport-belt
+      express-underground-belt
+      fast-inserter
+      fast-splitter
+      fast-transport-belt
+      fast-underground-belt
+      firearm-magazine
+      flamethrower
+      flamethrower-ammo
+      fluid-wagon
+      gate
+      grenade
+      hazard-concrete
+      heavy-oil
+      inserter
+      iron-chest
+      iron-plate
+      landfill
+      land-mine
+      light-oil
+      logistic-chest-active-provider
+      logistic-chest-buffer
+      logistic-chest-passive-provider
+      logistic-chest-requester
+      logistic-chest-storage
+      logistic-robot
+      long-handed-inserter
+      lubricant
+      medium-electric-pole
+      offshore-pump
+      petroleum-gas
+      piercing-rounds-magazine
+      piercing-shotgun-shell
+      pipe
+      pipe-to-ground
+      plastic-bar
+      poison-capsule
+      power-switch
+      productivity-module
+      programmable-speaker
+      pump
+      rail
+      rail-chain-signal
+      rail-signal
+      repair-pack
+      rocket
+      shotgun-shell
+      slowdown-capsule
+      small-lamp
+      speed-module
+      splitter
+      steam
+      steam-engine
+      steel-chest
+      steel-furnace
+      steel-plate
+      stone-brick
+      stone-furnace
+      stone-wall
+      storage-tank
+      sulfur
+      sulfuric-acid
+      train-stop
+      transport-belt
+      underground-belt
+      water
+      wood
+      wooden-chest
+
+    medium:
+      advanced-circuit
+      artillery-shell
+      artillery-targeting-remote
+      artillery-wagon
+      assembling-machine-2
+      battery-equipment
+      belt-immunity-equipment
+      cliff-explosives
+      cluster-grenade
+      combat-shotgun
+      effectivity-module-2
+      electric-engine-unit
+      electric-furnace
+      energy-shield-equipment
+      filter-inserter
+      flamethrower-turret
+      flying-robot-frame
+      gun-turret
+      heat-pipe
+      lab
+      laser-turret
+      light-armor
+      locomotive
+      low-density-structure
+      night-vision-equipment
+      oil-refinery
+      productivity-module-2
+      pumpjack
+      radar
+      refined-concrete
+      refined-hazard-concrete
+      roboport
+      rocket-control-unit
+      rocket-fuel
+      rocket-launcher
+      shotgun
+      solar-panel
+      solar-panel-equipment
+      solid-fuel
+      speed-module-2
+      spidertron-remote
+      stack-filter-inserter
+      stack-inserter
+      submachine-gun
+      substation
+      tank
+
+    hard:
+      artillery-turret
+      assembling-machine-3
+      atomic-bomb
+      battery-mk2-equipment
+      beacon
+      defender-capsule
+      distractor-capsule
+      exoskeleton-equipment
+      explosive-uranium-cannon-shell
+      heat-exchanger
+      heavy-armor
+      modular-armor
+      nuclear-fuel
+      personal-roboport-equipment
+      processing-unit
+      steam-turbine
+      uranium-235
+      uranium-238
+      uranium-cannon-shell
+      uranium-fuel-cell
+      uranium-ore
+      uranium-rounds-magazine
+
+    too easy (not selectable):
+      burner-inserter
+      burner-mining-drill
+      copper-cable
+      copper-ore
+      crude-oil
+      green-wire
+      iron-gear-wheel
+      iron-ore
+      iron-stick
+      pistol
+      red-wire
+      small-electric-pole
+      stone
+
+    too hard (not selectable):
+      centrifuge
+      destroyer-capsule
+      discharge-defense-equipment
+      effectivity-module-3
+      energy-shield-mk2-equipment
+      fusion-reactor-equipment
+      nuclear-reactor
+      personal-laser-defense-equipment
+      personal-roboport-mk2-equipment
+      power-armor
+      power-armor-mk2
+      productivity-module-3
+      raw-fish (very dependent on coastline)
+      rocket-silo
+      satellite
+      speed-module-3
+      spidertron
