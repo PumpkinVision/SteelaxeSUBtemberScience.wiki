@@ -27,8 +27,8 @@ These settings default to the values of 25 and 50.
 All recipes are built according to templates.
 
 * The templates make use of two 'types' of ingredients.
-  * "low average qty" ingredient has a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
-  * "high average qty" ingredient has an even chance of having a qty between 5 and 20.
+  * "low average qty" ingredients have a 90% chance of having a qty between 1 and 5 and a 10% chance of having a qty between 6 and 8.
+  * "high average qty" ingredients have an even chance of having a qty between 5 and 20.
 
 Note that a "low" average qty ingredient can reach as high as 8 and a "high" average ingredient can reach as low as 5. So higher average qty ingredients aren't guaranteed to be higher; they are just higher on average, and they have a higher ceiling.
 
