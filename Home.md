@@ -14,7 +14,7 @@ The third new science pack will require all of the vanilla science, 100 of the f
 
 The production recipe for each new science is random. The rest of the game is vanilla. The new sciences are introduced only to provide large, random production goals. They do not unlock new technologies apart from additional science.
 
-## Recipe randomization plan:
+## Recipe randomization plan
 ### Overview
 The recipes are random, but the randomization is controlled.
 The first set of science packs encountered have an "easy" difficulty. The next, "medium", and the final, "hard".
